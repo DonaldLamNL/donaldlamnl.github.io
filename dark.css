@@ -1,0 +1,27 @@
+:root {
+  color-scheme: dark;
+  --surface: #131923;
+  --ink: #e7edf5;
+  --muted: #b0bdcd;
+  --blue: #a1c7ff;
+  --line: #354151;
+  --wash: #1c2633;
+  --accent-soft: #263a54;
+  --accent-border: #627995;
+  --focus: #a9ceff;
+  --dot: #89b6f2;
+  --cover: linear-gradient(135deg, #203046, #1b2736);
+  --cover-border: #3b4d63;
+  --figure: #edf0f4;
+}
+
+.name-signature {
+  filter: invert(1);
+  mix-blend-mode: screen;
+}
+
+.institution-logo {
+  background: var(--figure);
+  border-radius: 4px;
+  padding: 0.25rem;
+}

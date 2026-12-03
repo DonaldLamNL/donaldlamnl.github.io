@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://donaldlamnl.github.io/sitemap.xml

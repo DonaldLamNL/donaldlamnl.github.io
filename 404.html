@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Man Ho Lam</title>
+  <link rel="icon" type="image/webp" href="/assets/favicon.webp">
+  <base href="/">
+  <script>
+    if (location.protocol === "file:") document.querySelector("base").href = new URL(".", location.href).href;
+  </script>
+  <meta name="theme-color" content="#153d78">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="dark.css" media="screen and (prefers-color-scheme: dark)" id="dark-style">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <main class="error-page">
+    <h1>Page not found</h1>
+    <p><a href="index.html">Man Ho Lam’s homepage</a> · <a href="publications.html">Publications</a></p>
+    <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <path class="theme-moon" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
+        <g class="theme-sun">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2 M12 20v2 M2 12h2 M20 12h2 M5 5l1.5 1.5 M17.5 17.5 19 19 M19 5l-1.5 1.5 M6.5 17.5 5 19"/>
+        </g>
+      </svg>
+    </button>
+  </main>
+</body>
+</html>
